@@ -1,6 +1,4 @@
-<h1 align="center">Hi, I'm Minerly Wozel 👋</h1>
-
-<h3 align="center">Web Development Student | Future Software Developer</h3>
+![Minerly Wozel](./banner.jpg)
 
 ---
 
