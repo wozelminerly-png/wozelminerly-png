@@ -32,7 +32,11 @@
 - Software Engineering
 
 ### 🤝 Connect with Me
+### 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wozelminerly-png&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wozelminerly-png&layout=compact&theme=radical)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6E2DBD?style=for-the-badge)](https://www.linkedin.com/in/minerly-wozel)
 
 ---
