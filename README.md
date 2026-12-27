@@ -1,4 +1,4 @@
-![Minerly Wozel](./banner.jpg)
+![Minerly Wozel](./banner.png)
 
 ---
 
