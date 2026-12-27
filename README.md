@@ -38,7 +38,15 @@
 - IES Pío Baroja — Madrid, Spain
 - Currently studying
 - Programming, databases and cloud computing.
+### 🚀 Featured Projects
 
+**🇻🇪 VioletStay Venezuela**
+
+Hotel search and booking simulation developed 
+with HTML, CSS, JavaScript and LocalStorage.
+
+[🌐 Live Demo](https://wozelminerly-png.github.io/violetstay-venezuela/) |
+[💻 Source Code](https://github.com/wozelminerly-png/violetstay-venezuela)
 ### 🤝 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6E2DBD?style=for-the-badge)](https://www.linkedin.com/in/minerly-wozel)
